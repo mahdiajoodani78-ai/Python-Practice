@@ -365,12 +365,19 @@
 
 # project 8 : Python Functions _ tamrin 1 : E-commerce Order Management System
 
+product = []
+
 def show_products(**prouduct):
     print(prouduct)
 
 show_products(laptop = "25000000", mouse = "500000", keyboard = "1200000", monitor = "8000000")
 
 def add_to_cart(prouduct , quentity):
-    return 
-    
+    product.append((prouduct , quentity))
+
+
+add_to_cart(prouduct = "case" , quentity = 2)
+
+print(product)
+
 
