@@ -365,12 +365,12 @@
 
 # project 8 : Python Functions _ tamrin 1 : E-commerce Order Management System
 
-# *Customer_Name , Email , Address , Shipping_Method = "standard",Discount_Code = "none" 
-def create_order(Shipping_Method = "standard" , Discount_Code = "None" , **Customer_Information):
-    return f"Name: {create_order} \nEmaile: {create_order} \nCity: {create_order}"
+def show_products(**prouduct):
+    print(prouduct)
 
-create_order(
-    Name = "mahdi",
-    Emaile = "ajoodani.eng",
-    City = "Shahrood"
-    )
+show_products(laptop = "25000000", mouse = "500000", keyboard = "1200000", monitor = "8000000")
+
+def add_to_cart(prouduct , quentity):
+    return 
+    
+
