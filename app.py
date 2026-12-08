@@ -365,19 +365,23 @@
 
 # project 8 : Python Functions _ tamrin 1 : E-commerce Order Management System
 
-product = []
+products = {
+    "laptop": 30000000,
+    "phone": 15000000,
+    "headphone": 2000000,
+    "mouse": 800000
+}
 
-def show_products(**prouduct):
-    print(prouduct)
+def show_products(products):
+    for product, price in products.items():
+        print(f"product: {product} , price: {price}")
 
-show_products(laptop = "25000000", mouse = "500000", keyboard = "1200000", monitor = "8000000")
+def calculate_price(products,product,quentity):
+    if product in products:
+        price = products[product] * quentity
+    else:
+        print("None")
 
-def add_to_cart(prouduct , quentity):
-    product.append((prouduct , quentity))
 
-
-add_to_cart(prouduct = "case" , quentity = 2)
-
-print(product)
 
 
