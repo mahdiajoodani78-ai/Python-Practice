@@ -379,9 +379,11 @@ def show_products(products):
 def calculate_price(products,product,quentity):
     if product in products:
         price = products[product] * quentity
+        print(price)
     else:
         print("None")
 
 
 
 
+calculate_price(products,'phone',3)
