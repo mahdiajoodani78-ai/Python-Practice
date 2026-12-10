@@ -394,8 +394,8 @@ def calculate_total(products):
     total = 0
 
     for product, price in products.items():
-        total += products[product]
-        print(total)
+        total += price
+        return total
 
-
-calculate_total(products)
+result = calculate_total(products)
+print(result)
