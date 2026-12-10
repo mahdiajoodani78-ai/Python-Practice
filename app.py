@@ -383,7 +383,13 @@ def calculate_price(products,product,quentity):
     else:
         print("None")
 
+def add_product(products, product, price):
+    products[product] = price
 
 
+add_product(products , "keyboard" , "230000")
 
-calculate_price(products,'phone',3)
+
+def calculate_total(products, price):
+    total = 0
+    total = products[product] 
