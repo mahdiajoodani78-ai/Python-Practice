@@ -379,7 +379,7 @@ def show_products(products):
 def calculate_price(products,product,quentity):
     if product in products:
         price = products[product] * quentity
-        print(price)
+        return price
     else:
         print("None")
 
@@ -387,12 +387,13 @@ def add_product(products, product, price):
     products[product] = price
 
 
-add_product(products , "keyboard" , "230000")
+add_product(products , "keyboard" , 230000)
 
 
 def calculate_total(products):
-    for product, price in products:
-        total = 0
+    total = 0
+
+    for product, price in products.items():
         total += products[product]
         print(total)
 
