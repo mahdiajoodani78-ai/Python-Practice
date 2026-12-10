@@ -399,3 +399,13 @@ def calculate_total(products):
 
 result = calculate_total(products)
 print(result)
+
+def calculate_average(*args):
+    total = 0
+
+    for price in args:
+        total += price
+    return total/2
+
+print(calculate_average(10, 20, 130, 120))
+
