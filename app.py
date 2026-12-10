@@ -390,6 +390,11 @@ def add_product(products, product, price):
 add_product(products , "keyboard" , "230000")
 
 
-def calculate_total(products, price):
-    total = 0
-    total = products[product] 
+def calculate_total(products):
+    for product, price in products:
+        total = 0
+        total += products[product]
+        print(total)
+
+
+calculate_total(products)
