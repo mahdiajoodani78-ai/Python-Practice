@@ -398,7 +398,7 @@ def calculate_total(products):
         return total
 
 result = calculate_total(products)
-print(result)
+# print(result)
 
 def calculate_average(*args):
     total = 0
@@ -410,7 +410,8 @@ def calculate_average(*args):
 # print(calculate_average(10, 20, 130, 120))
 
 def show_order_info(**kwargs):
-    for items in kwargs:
-        return f" : {value}"
+    for key, value in kwargs.items():
+        result = print(f"{key} : {value}")
+    return result
 
-show_order_info(customer="Ali", product="Laptop", quantity=2, city="Tehran")
+print(show_order_info(customer="Ali", product="Laptop", quantity=2, city="Tehran"))
