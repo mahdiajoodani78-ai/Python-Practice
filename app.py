@@ -411,7 +411,6 @@ def calculate_average(*args):
 
 def show_order_info(**kwargs):
     for key, value in kwargs.items():
-        result = print(f"{key} : {value}")
-    return result
+        return f"{key} : {value}"
 
 print(show_order_info(customer="Ali", product="Laptop", quantity=2, city="Tehran"))
