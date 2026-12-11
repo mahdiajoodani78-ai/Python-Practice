@@ -365,52 +365,60 @@
 
 # project 8 : Python Functions _ tamrin 1 : E-commerce Order Management System
 
-products = {
-    "laptop": 30000000,
-    "phone": 15000000,
-    "headphone": 2000000,
-    "mouse": 800000
-}
+# products = {
+#     "laptop": 30000000,
+#     "phone": 15000000,
+#     "headphone": 2000000,
+#     "mouse": 800000
+# }
 
-def show_products(products):
-    for product, price in products.items():
-        print(f"product: {product} , price: {price}")
+# def show_products(products):
+#     for product, price in products.items():
+#         print(f"product: {product} , price: {price}")
 
-def calculate_price(products,product,quentity):
-    if product in products:
-        price = products[product] * quentity
-        return price
-    else:
-        print("None")
+# def calculate_price(products,product,quentity):
+#     if product in products:
+#         price = products[product] * quentity
+#         return price
+#     else:
+#         print("None")
 
-def add_product(products, product, price):
-    products[product] = price
-
-
-add_product(products , "keyboard" , 230000)
+# def add_product(products, product, price):
+#     products[product] = price
 
 
-def calculate_total(products):
-    total = 0
+# add_product(products , "keyboard" , 230000)
 
-    for product, price in products.items():
-        total += price
-        return total
 
-result = calculate_total(products)
+# def calculate_total(products):
+#     total = 0
+
+#     for product, price in products.items():
+#         total += price
+#         return total
+
+# result = calculate_total(products)
 # print(result)
 
-def calculate_average(*args):
-    total = 0
+# def calculate_average(*args):
+#     total = 0
 
-    for price in args:
-        total += price
-    return total/2
+#     for price in args:
+#         total += price
+#     return total/2
 
 # print(calculate_average(10, 20, 130, 120))
 
-def show_order_info(**kwargs):
-    for key, value in kwargs.items():
-        return f"{key} : {value}"
+# def show_order_info(**kwargs):
+#     result = ""
+#     for key, value in kwargs.items():
+#         result += f"{key} : {value} \n"
+#     return result.rstrip()
 
-print(show_order_info(customer="Ali", product="Laptop", quantity=2, city="Tehran"))
+# print(show_order_info(customer="Ali", product="Laptop", quantity=2, city="Tehran"))
+
+# ____________________________________________________________________________
+
+# project 8 : Python Functions _ tamrin 1 : E-commerce Order Management System
+
+
