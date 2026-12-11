@@ -407,5 +407,10 @@ def calculate_average(*args):
         total += price
     return total/2
 
-print(calculate_average(10, 20, 130, 120))
+# print(calculate_average(10, 20, 130, 120))
 
+def show_order_info(**kwargs):
+    for items in kwargs:
+        return f" : {value}"
+
+show_order_info(customer="Ali", product="Laptop", quantity=2, city="Tehran")
